@@ -1,0 +1,8 @@
+/target
+/data
+*.keystore.json
+*.key
+*.redb
+/config/net-node-*.toml
+/opencode.json
+.DS_Store

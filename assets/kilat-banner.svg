@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="Kilat Blockchain Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d061"/>
+      <stop offset="100%" stop-color="#e39d24"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="240" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="238" rx="15" fill="none" stroke="#30363d" stroke-width="2"/>
+
+  <!-- Subtle grid accent -->
+  <g stroke="#21262d" stroke-width="1" opacity="0.6">
+    <line x1="720" y1="0" x2="720" y2="240"/>
+    <line x1="800" y1="0" x2="800" y2="240"/>
+    <line x1="880" y1="0" x2="880" y2="240"/>
+    <line x1="660" y1="80" x2="960" y2="80"/>
+    <line x1="660" y1="160" x2="960" y2="160"/>
+  </g>
+
+  <!-- Emblem circle + lightning bolt -->
+  <circle cx="130" cy="120" r="64" fill="#161b22" stroke="url(#gold)" stroke-width="4"/>
+  <polygon points="140,68 98,128 126,128 118,172 162,110 133,110" fill="url(#gold)"/>
+
+  <!-- Title & subtitle -->
+  <text x="230" y="108" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="48" font-weight="800" fill="#e6edf3" letter-spacing="2">KILAT BLOCKCHAIN</text>
+  <text x="232" y="146" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" fill="#8b949e">Modular Rust Blockchain · RFC 6962 Merkle · Hybrid Post-Quantum · redb v3</text>
+
+  <!-- Pills -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">
+    <rect x="232" y="168" width="96" height="28" rx="14" fill="#1f2937" stroke="#30363d"/>
+    <text x="280" y="187" fill="#f0c040" text-anchor="middle">Apache-2.0</text>
+
+    <rect x="340" y="168" width="112" height="28" rx="14" fill="#1f2937" stroke="#30363d"/>
+    <text x="396" y="187" fill="#58a6ff" text-anchor="middle">Ed25519 + PQ</text>
+
+    <rect x="464" y="168" width="126" height="28" rx="14" fill="#1f2937" stroke="#30363d"/>
+    <text x="527" y="187" fill="#3fb950" text-anchor="middle">Linux &amp; Windows</text>
+  </g>
+</svg>

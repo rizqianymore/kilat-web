@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Kilat Blockchain Architecture">
+  <rect width="920" height="300" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="460" y="36" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#e6edf3" text-anchor="middle">Kilat Workspace Architecture</text>
+
+  <!-- wallet-cli -->
+  <rect x="36" y="72" width="220" height="170" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+  <text x="146" y="100" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#58a6ff" text-anchor="middle">crates/wallet-cli</text>
+  <g font-family="system-ui, sans-serif" font-size="12" fill="#c9d1d9" text-anchor="middle">
+    <text x="146" y="128">Monero-style Shell &amp; TUI</text>
+    <text x="146" y="150">Argon2id (RFC 9106) Keystore</text>
+    <text x="146" y="172">AES-256-GCM + AAD + zeroize</text>
+    <text x="146" y="194">QR Code · PoW Miner</text>
+    <text x="146" y="216">Hidden Prompt (rpassword)</text>
+  </g>
+
+  <!-- node -->
+  <rect x="346" y="72" width="230" height="170" rx="10" fill="#161b22" stroke="#f0c040" stroke-width="2"/>
+  <text x="461" y="100" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#f0c040" text-anchor="middle">crates/node</text>
+  <g font-family="system-ui, sans-serif" font-size="12" fill="#c9d1d9" text-anchor="middle">
+    <text x="461" y="128">HTTP RPC (axum) · 14 Routes</text>
+    <text x="461" y="150">Web Explorer &amp; /metrics</text>
+    <text x="461" y="172">P2P (Semaphore 128 + IP Cap)</text>
+    <text x="461" y="194">Bounded Mempool (5,000 txs)</text>
+    <text x="461" y="216">redb v3 Per-Account + Migrate</text>
+  </g>
+
+  <!-- chain-core -->
+  <rect x="664" y="72" width="220" height="170" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <text x="774" y="100" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#3fb950" text-anchor="middle">crates/chain-core</text>
+  <g font-family="system-ui, sans-serif" font-size="12" fill="#c9d1d9" text-anchor="middle">
+    <text x="774" y="128">klt0 Prefix Addresses</text>
+    <text x="774" y="150">Ed25519 + Dilithium3 (PQ)</text>
+    <text x="774" y="172">RFC 6962 Merkle Tree</text>
+    <text x="774" y="194">PoA Consensus · Halving</text>
+    <text x="774" y="216">SHA-256 PoW Helper</text>
+  </g>
+
+  <!-- Arrows -->
+  <line x1="256" y1="157" x2="342" y2="157" stroke="#8b949e" stroke-width="2"/>
+  <polygon points="346,157 336,151 336,163" fill="#8b949e"/>
+  <text x="301" y="146" font-family="system-ui, sans-serif" font-size="11" fill="#8b949e" text-anchor="middle">HTTP RPC</text>
+
+  <line x1="576" y1="157" x2="660" y2="157" stroke="#8b949e" stroke-width="2"/>
+  <polygon points="664,157 654,151 654,163" fill="#8b949e"/>
+  <text x="620" y="146" font-family="system-ui, sans-serif" font-size="11" fill="#8b949e" text-anchor="middle">Library</text>
+
+  <text x="460" y="274" font-family="system-ui, sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">External Clients (Python / Node.js / Browser) connect via CORS-enabled HTTP RPC</text>
+</svg>
