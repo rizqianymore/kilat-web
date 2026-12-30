@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Kilat Blockchain">
+  <rect width="1200" height="630" fill="#f8f9fa"/>
+  <rect x="28" y="28" width="1144" height="574" rx="24" fill="#ffffff" stroke="#dee2e6" stroke-width="3"/>
+
+  <!-- Emblem -->
+  <circle cx="600" cy="190" r="68" fill="#e7f1ff" stroke="#0d6efd" stroke-width="6"/>
+  <polygon points="612,136 566,198 598,198 588,244 634,182 602,182" fill="#0d6efd"/>
+
+  <!-- Title & subtitle -->
+  <text x="600" y="330" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="68" font-weight="800" fill="#212529" text-anchor="middle">Kilat Blockchain</text>
+  <text x="600" y="395" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#495057" text-anchor="middle">Modular Rust Blockchain · Hybrid Post-Quantum · RFC 6962</text>
+
+  <!-- Feature pills -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="600" text-anchor="middle">
+    <rect x="190" y="455" width="240" height="52" rx="26" fill="#f1f3f5" stroke="#ced4da"/>
+    <text x="310" y="489" fill="#0d6efd">Ed25519 + Dilithium3</text>
+
+    <rect x="460" y="455" width="280" height="52" rx="26" fill="#f1f3f5" stroke="#ced4da"/>
+    <text x="600" y="489" fill="#212529">redb v3 &amp; Explorer</text>
+
+    <rect x="770" y="455" width="240" height="52" rx="26" fill="#f1f3f5" stroke="#ced4da"/>
+    <text x="890" y="489" fill="#198754">Apache-2.0 · ID</text>
+  </g>
+</svg>
