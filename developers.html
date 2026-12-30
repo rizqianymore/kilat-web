@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Developers — Kilat Blockchain</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-body-tertiary text-body d-flex flex-column min-vh-100">
+  <nav class="navbar navbar-expand-lg bg-body border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-semibold d-flex align-items-center gap-2" href="index.html">
+        <i class="fa-solid fa-bolt text-primary"></i><span>Kilat</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="how-it-works.html">How it works</a></li>
+          <li class="nav-item"><a class="nav-link" href="getting-started.html">Getting started</a></li>
+          <li class="nav-item"><a class="nav-link active" href="developers.html">Developers</a></li>
+          <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="whitepaper.html">Whitepaper</a></li>
+        </ul>
+        <a class="btn btn-outline-secondary btn-sm" href="https://github.com/rizqianymore/kilat-blockchains" target="_blank" rel="noopener"><i class="fa-brands fa-github me-1"></i>GitHub</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5 flex-grow-1">
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-10">
+        <h1 class="h2 fw-bold mb-2">Developers &amp; RPC API</h1>
+        <p class="text-body-secondary mb-4">Connect any web app, bot, or backend service over CORS-enabled HTTP JSON RPC.</p>
+
+        <div class="card border-0 shadow-sm bg-body mb-4">
+          <div class="card-header bg-body border-bottom fw-semibold">RPC endpoints</div>
+          <div class="table-responsive">
+            <table class="table table-hover mb-0 small">
+              <thead><tr><th>Method</th><th>Path</th><th>Description</th></tr></thead>
+              <tbody>
+                <tr><td><code>GET</code></td><td><code>/health</code></td><td>Liveness probe and tip height</td></tr>
+                <tr><td><code>GET</code></td><td><code>/status</code></td><td>Node ID, chain ID, height, mempool, validator</td></tr>
+                <tr><td><code>GET</code></td><td><code>/supply</code></td><td>Circulating supply, max supply, next block reward</td></tr>
+                <tr><td><code>GET</code></td><td><code>/metrics</code></td><td>Prometheus metrics</td></tr>
+                <tr><td><code>GET</code></td><td><code>/peers</code></td><td>Configured P2P peers</td></tr>
+                <tr><td><code>GET</code></td><td><code>/mempool</code></td><td>Pending transactions</td></tr>
+                <tr><td><code>GET</code></td><td><code>/balance/:address</code></td><td>Account balance and nonce</td></tr>
+                <tr><td><code>GET</code></td><td><code>/address/:address/txs</code></td><td>Recent transaction history</td></tr>
+                <tr><td><code>GET</code></td><td><code>/blocks</code></td><td>Latest blocks</td></tr>
+                <tr><td><code>GET</code></td><td><code>/blocks/:height</code></td><td>Block detail by height</td></tr>
+                <tr><td><code>POST</code></td><td><code>/tx</code></td><td>Submit a signed transaction</td></tr>
+                <tr><td><code>GET</code></td><td><code>/tx/:hash</code></td><td>Look up transaction status</td></tr>
+                <tr><td><code>POST</code></td><td><code>/mine</code></td><td>Produce next block (optional <code>X-API-Key</code>)</td></tr>
+                <tr><td><code>GET</code></td><td><code>/explorer</code></td><td>Built-in web block explorer</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="row g-3 g-lg-4">
+          <div class="col-12 col-md-6">
+            <div class="card border-0 shadow-sm bg-body h-100">
+              <div class="card-body p-4">
+                <h5 class="h6 fw-semibold mb-2"><i class="fa-brands fa-python text-primary me-2"></i>Python client</h5>
+                <pre class="bg-body-tertiary border p-3 rounded mb-0 small"><code>python3 examples/client.py</code></pre>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="card border-0 shadow-sm bg-body h-100">
+              <div class="card-body p-4">
+                <h5 class="h6 fw-semibold mb-2"><i class="fa-brands fa-node-js text-primary me-2"></i>Node.js client</h5>
+                <pre class="bg-body-tertiary border p-3 rounded mb-0 small"><code>node examples/client.mjs</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-4 border-top bg-body-tertiary">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-center align-items-center gap-4 mb-3">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Rust_programming_language_black_logo.svg/120px-Rust_programming_language_black_logo.svg.png?utm_source=id.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" alt="Rust" style="height: 36px; width: auto; object-fit: contain;">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Logo_Bangga_Buatan_Indonesia.svg/960px-Logo_Bangga_Buatan_Indonesia.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail&amp;_=20250901014601" alt="Bangga Buatan Indonesia" style="height: 40px; width: auto; object-fit: contain;">
+      </div>
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small text-body-secondary">
+        <span><i class="fa-solid fa-bolt text-primary me-1"></i>Kilat Blockchain · Open-source project (Apache-2.0) · Made with <i class="fa-solid fa-heart text-danger mx-1"></i>in Indonesia</span>
+        <a class="text-body-secondary text-decoration-none" href="https://github.com/rizqianymore/kilat-blockchains" target="_blank" rel="noopener">github.com/rizqianymore/kilat-blockchains</a>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
