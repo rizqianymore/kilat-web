@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260" role="img" aria-label="Kilat Blockchain Architecture">
+  <rect width="920" height="260" rx="12" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1.5"/>
+  <text x="460" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#212529" text-anchor="middle">Kilat architecture</text>
+
+  <!-- wallet-cli -->
+  <rect x="40" y="60" width="220" height="156" rx="10" fill="#ffffff" stroke="#cfe2ff" stroke-width="2"/>
+  <text x="150" y="88" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#0d6efd" text-anchor="middle">wallet-cli</text>
+  <g font-family="system-ui, sans-serif" font-size="12" fill="#495057" text-anchor="middle">
+    <text x="150" y="114">Monero-style shell</text>
+    <text x="150" y="136">Argon2id (RFC 9106)</text>
+    <text x="150" y="158">AES-256-GCM + zeroize</text>
+    <text x="150" y="180">QR code &amp; PoW miner</text>
+    <text x="150" y="202">Linux &amp; Windows</text>
+  </g>
+
+  <!-- node -->
+  <rect x="350" y="60" width="220" height="156" rx="10" fill="#ffffff" stroke="#cfe2ff" stroke-width="2"/>
+  <text x="460" y="88" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#0d6efd" text-anchor="middle">node</text>
+  <g font-family="system-ui, sans-serif" font-size="12" fill="#495057" text-anchor="middle">
+    <text x="460" y="114">HTTP RPC (axum)</text>
+    <text x="460" y="136">Explorer &amp; /metrics</text>
+    <text x="460" y="158">P2P (cap 128, IP cap 8)</text>
+    <text x="460" y="180">Mempool (5,000 txs)</text>
+    <text x="460" y="202">redb v3 per-account</text>
+  </g>
+
+  <!-- chain-core -->
+  <rect x="660" y="60" width="220" height="156" rx="10" fill="#ffffff" stroke="#cfe2ff" stroke-width="2"/>
+  <text x="770" y="88" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#0d6efd" text-anchor="middle">chain-core</text>
+  <g font-family="system-ui, sans-serif" font-size="12" fill="#495057" text-anchor="middle">
+    <text x="770" y="114">klt0 &amp; klt1 (Bech32m)</text>
+    <text x="770" y="136">Ed25519 + Dilithium3</text>
+    <text x="770" y="158">RFC 6962 Merkle tree</text>
+    <text x="770" y="180">PoA + halving (21M)</text>
+    <text x="770" y="202">SHA-256 PoW helper</text>
+  </g>
+
+  <!-- Arrows -->
+  <line x1="262" y1="138" x2="346" y2="138" stroke="#6c757d" stroke-width="2"/>
+  <polygon points="350,138 340,132 340,144" fill="#6c757d"/>
+  <text x="305" y="128" font-family="system-ui, sans-serif" font-size="11" fill="#6c757d" text-anchor="middle">HTTP RPC</text>
+
+  <line x1="572" y1="138" x2="656" y2="138" stroke="#6c757d" stroke-width="2"/>
+  <polygon points="660,138 650,132 650,144" fill="#6c757d"/>
+  <text x="615" y="128" font-family="system-ui, sans-serif" font-size="11" fill="#6c757d" text-anchor="middle">library</text>
+
+  <text x="460" y="240" font-family="system-ui, sans-serif" font-size="12" fill="#6c757d" text-anchor="middle">Open-source · Apache-2.0 · Made in Indonesia</text>
+</svg>
